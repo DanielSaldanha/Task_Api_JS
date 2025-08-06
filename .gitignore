@@ -1,0 +1,14 @@
+# Diretórios comuns
+node_modules/
+dist/
+build/
+venv/
+
+# Arquivos de configuração
+*.log
+*.tmp
+*.env
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
